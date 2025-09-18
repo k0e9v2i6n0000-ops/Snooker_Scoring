@@ -25,7 +25,7 @@ def select_corners(frame):
     return np.float32(coords)
 
 
-def get_perspective_matrix(src_pts, width=1280, height=640):
+def get_perspective_matrix(src_pts, width=1920, height=960):
     """Compute perspective transform matrix given source points."""
     dst_pts = np.float32([[0, 0], [width, 0], [width, height], [0, height]])
     M = cv2.getPerspectiveTransform(src_pts, dst_pts)
